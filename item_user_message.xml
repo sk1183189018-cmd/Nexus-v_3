@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="end" android:paddingHorizontal="8dp" android:paddingVertical="3dp"
+    android:orientation="vertical">
+    <TextView android:id="@+id/tvMessage"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="end" android:maxWidth="290dp" android:padding="12dp"
+        android:textColor="#FFFFFF" android:textSize="14sp" android:lineSpacingExtra="2dp"
+        android:background="@drawable/bubble_user"/>
+    <TextView android:id="@+id/tvTime"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="end" android:textColor="#1A3A2A" android:textSize="10sp"
+        android:paddingEnd="4dp" android:paddingTop="2dp" android:fontFamily="monospace"/>
+</LinearLayout>

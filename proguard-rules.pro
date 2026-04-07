@@ -1,0 +1,6 @@
+-keep class com.nexus.assistant.** { *; }
+-keep class okhttp3.** { *; }
+-keep class org.json.** { *; }
+-keep class androidx.security.crypto.** { *; }
+-keep class androidx.biometric.** { *; }
+-keep class androidx.room.** { *; }

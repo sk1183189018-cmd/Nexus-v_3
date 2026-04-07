@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0F">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="📝 My Notes" android:textColor="#00FFB3" android:textSize="22sp"
+        android:textStyle="bold" android:fontFamily="monospace" android:id="@+id/tvNotesTitle"
+        android:layout_marginTop="20dp" android:layout_marginStart="16dp"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button android:id="@+id/btnBack"
+        android:layout_width="wrap_content" android:layout_height="36dp"
+        android:text="← Back" android:textColor="#00FFB3" android:backgroundTint="#0D1F1A"
+        android:layout_marginTop="16dp" android:layout_marginEnd="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerNotes"
+        android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvNotesTitle"
+        app:layout_constraintBottom_toTopOf="@id/noteInputBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView android:id="@+id/tvEmpty"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Koi note nahi hai Boss!\nNeeche likho aur save karo."
+        android:textColor="#1A3A2A" android:textSize="14sp" android:gravity="center"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/tvNotesTitle"
+        app:layout_constraintBottom_toTopOf="@id/noteInputBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <LinearLayout android:id="@+id/noteInputBar"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="10dp" android:background="#0D0D15"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <EditText android:id="@+id/etNote"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Note likho Boss..."
+            android:hintTextColor="#1A3A2A" android:textColor="#CCFFEE"
+            android:background="@drawable/input_bg" android:padding="12dp"
+            android:textSize="14sp" android:fontFamily="monospace" android:maxLines="3"/>
+
+        <Button android:id="@+id/btnAddNote"
+            android:layout_width="wrap_content" android:layout_height="48dp"
+            android:text="Save" android:textColor="#000000"
+            android:backgroundTint="#00FFB3" android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Nexus" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00FFB3</item>
+        <item name="colorPrimaryVariant">#00CC8F</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSurface">#0D0D15</item>
+        <item name="android:windowBackground">#0A0A0F</item>
+        <item name="android:statusBarColor">#0A0A0F</item>
+        <item name="android:navigationBarColor">#0D0D15</item>
+        <item name="android:textColorPrimary">#CCFFEE</item>
+        <item name="android:textColorSecondary">#00AA77</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+    <style name="Theme.Nexus.Splash" parent="Theme.Nexus">
+        <item name="android:windowBackground">#0A0A0F</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
